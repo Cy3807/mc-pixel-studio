@@ -1,0 +1,32 @@
+{
+  "id": "vent",
+  "title": "钛灰风栅",
+  "prompt": "$mc-pixel-studio 画 16×16 方块材质，冷调工业散热格栅，深灰蓝壳体，横向百叶，左下角一条极小的橙色警示线。采用连续干净的同色阶，拒绝黑描边、随机噪点和脏污。三个面一致、不透明、可平铺，附九宫格预览。",
+  "palette": {
+    "k": "192834",
+    "b": "304351",
+    "s": "526b7c",
+    "t": "8198a3",
+    "o": "e69b43"
+  },
+  "kind": "block",
+  "size": 16,
+  "side": [
+    "ssssssssssssssss",
+    "ssttttttttttttss",
+    "stbbbbbbbbbbbbss",
+    "ssbkkkkkkkkkkbss",
+    "ssbttttttttttbss",
+    "ssbkkkkkkkkkkbss",
+    "ssbttttttttttbss",
+    "ssbkkkkkkkkkkbss",
+    "ssbttttttttttbss",
+    "ssbkkkkkkkkkkbss",
+    "ssbttttttttttbss",
+    "ssbkkkkkkkkkkbss",
+    "ssbbbbbbbbbbbbss",
+    "ssssssssssssssss",
+    "sssoooosssssssss",
+    "ssssssssssssssss"
+  ]
+}

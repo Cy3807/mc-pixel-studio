@@ -1,0 +1,31 @@
+{
+  "id": "tiles",
+  "title": "青瓦叠铺",
+  "prompt": "$mc-pixel-studio 画 16×16 方块材质，东方建筑青灰筒瓦，纵向瓦垄错落受光，四格一组，接缝压暗，素净无杂色。采用连续干净的同色阶，拒绝黑描边、随机噪点和脏污。三个面一致、不透明、可平铺，附九宫格预览。",
+  "palette": {
+    "d": "313a3b",
+    "k": "192626",
+    "s": "57625f",
+    "h": "869087"
+  },
+  "kind": "block",
+  "size": 16,
+  "side": [
+    "hssdhssdhssdhssd",
+    "ssdkssdkssdkssdk",
+    "ssdkssdkssdkssdk",
+    "dddkdddkdddkdddk",
+    "hssdhssdhssdhssd",
+    "ssdkssdkssdkssdk",
+    "ssdkssdkssdkssdk",
+    "dddkdddkdddkdddk",
+    "hssdhssdhssdhssd",
+    "ssdkssdkssdkssdk",
+    "ssdkssdkssdkssdk",
+    "dddkdddkdddkdddk",
+    "hssdhssdhssdhssd",
+    "ssdkssdkssdkssdk",
+    "ssdkssdkssdkssdk",
+    "dddkdddkdddkdddk"
+  ]
+}

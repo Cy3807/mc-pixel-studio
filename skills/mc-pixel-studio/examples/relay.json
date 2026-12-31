@@ -1,0 +1,453 @@
+{
+  "id": "relay",
+  "title": "北港电源箱",
+  "prompt": "$mc-pixel-studio 冷调工业系列。做一台便携外勤电源，深蓝灰钣金、凸出的四角防撞护板、顶部提梁、前置青色电量表、右侧百叶散热片、少量橙色警示锁扣。阳极氧化金属以平直高光分面，线条成组，拒绝锈点、脏污、拟人表情和霓虹泛光。16×。",
+  "palette": {
+    "k": "192834",
+    "b": "304351",
+    "s": "526b7c",
+    "t": "8198a3",
+    "w": "b5c7cb",
+    "a": "78deda",
+    "c": "2b918e",
+    "o": "e69b43"
+  },
+  "kind": "model",
+  "boxes": [
+    {
+      "name": "底座",
+      "at": [
+        1,
+        1,
+        3
+      ],
+      "size": [
+        14,
+        2,
+        10
+      ],
+      "mat": "b"
+    },
+    {
+      "name": "脚垫",
+      "at": [
+        1,
+        0,
+        2
+      ],
+      "size": [
+        3,
+        1,
+        3
+      ],
+      "mat": "k"
+    },
+    {
+      "name": "脚垫",
+      "at": [
+        1,
+        0,
+        11
+      ],
+      "size": [
+        3,
+        1,
+        3
+      ],
+      "mat": "k"
+    },
+    {
+      "name": "脚垫",
+      "at": [
+        12,
+        0,
+        2
+      ],
+      "size": [
+        3,
+        1,
+        3
+      ],
+      "mat": "k"
+    },
+    {
+      "name": "脚垫",
+      "at": [
+        12,
+        0,
+        11
+      ],
+      "size": [
+        3,
+        1,
+        3
+      ],
+      "mat": "k"
+    },
+    {
+      "name": "外壳",
+      "at": [
+        2,
+        3,
+        3
+      ],
+      "size": [
+        12,
+        10,
+        10
+      ],
+      "mat": "s",
+      "faces": {
+        "south": [
+          "tttttttttttt",
+          "ssbbbbbbbbss",
+          "sskkkkkkkkss",
+          "sskaaaacckss",
+          "sskkkkkkkkss",
+          "ssbbbbbbbbss",
+          "ssssssssssss",
+          "ssbbbbbbooss",
+          "ssbbbbbbooss",
+          "bbbbbbbbbbbb"
+        ],
+        "east": [
+          "tttttttttt",
+          "ssssssssss",
+          "bbbbbbbbbb",
+          "bkkkkkkkkb",
+          "bssssssssb",
+          "bkkkkkkkkb",
+          "bssssssssb",
+          "bkkkkkkkkb",
+          "bbbbbbbbbb",
+          "ssssssssss"
+        ],
+        "north": [
+          "tttttttttttt",
+          "ssssssssssss",
+          "sbbbbbbbbbbs",
+          "sbkkkkkkkkbs",
+          "sbssssssssbs",
+          "sbkkkkkkkkbs",
+          "sbssssssssbs",
+          "sbkkkkkkkkbs",
+          "sbbbbbbbbbbs",
+          "ssssssssssss"
+        ]
+      }
+    },
+    {
+      "name": "防撞条",
+      "at": [
+        1,
+        1,
+        2
+      ],
+      "size": [
+        2,
+        12,
+        1
+      ],
+      "mat": "b",
+      "faces": {
+        "south": [
+          "t.",
+          "..",
+          "oo",
+          "oo",
+          "..",
+          "..",
+          "..",
+          "..",
+          "..",
+          "..",
+          "..",
+          "kk"
+        ]
+      }
+    },
+    {
+      "name": "防撞条",
+      "at": [
+        1,
+        1,
+        13
+      ],
+      "size": [
+        2,
+        12,
+        1
+      ],
+      "mat": "b",
+      "faces": {
+        "south": [
+          "t.",
+          "..",
+          "oo",
+          "oo",
+          "..",
+          "..",
+          "..",
+          "..",
+          "..",
+          "..",
+          "..",
+          "kk"
+        ]
+      }
+    },
+    {
+      "name": "防撞条",
+      "at": [
+        13,
+        1,
+        2
+      ],
+      "size": [
+        2,
+        12,
+        1
+      ],
+      "mat": "b",
+      "faces": {
+        "south": [
+          "t.",
+          "..",
+          "oo",
+          "oo",
+          "..",
+          "..",
+          "..",
+          "..",
+          "..",
+          "..",
+          "..",
+          "kk"
+        ]
+      }
+    },
+    {
+      "name": "防撞条",
+      "at": [
+        13,
+        1,
+        13
+      ],
+      "size": [
+        2,
+        12,
+        1
+      ],
+      "mat": "b",
+      "faces": {
+        "south": [
+          "t.",
+          "..",
+          "oo",
+          "oo",
+          "..",
+          "..",
+          "..",
+          "..",
+          "..",
+          "..",
+          "..",
+          "kk"
+        ]
+      }
+    },
+    {
+      "name": "侧脊",
+      "at": [
+        1,
+        3,
+        3
+      ],
+      "size": [
+        1,
+        10,
+        10
+      ],
+      "mat": "b",
+      "faces": {
+        "west": [
+          "tttttttttt",
+          "tbbbbbbbbt",
+          "tbkkkkkkbt",
+          "tbssssssbt",
+          "tbkkkkkkbt",
+          "tbssssssbt",
+          "tbkkkkkkbt",
+          "tbssssssbt",
+          "tbbbbbbbbt",
+          "bbbbbbbbbb"
+        ]
+      }
+    },
+    {
+      "name": "侧脊",
+      "at": [
+        14,
+        3,
+        3
+      ],
+      "size": [
+        1,
+        10,
+        10
+      ],
+      "mat": "b",
+      "faces": {
+        "east": [
+          "tttttttttt",
+          "tbbbbbbbbt",
+          "tbkkkkkkbt",
+          "tbssssssbt",
+          "tbkkkkkkbt",
+          "tbssssssbt",
+          "tbkkkkkkbt",
+          "tbssssssbt",
+          "tbbbbbbbbt",
+          "bbbbbbbbbb"
+        ]
+      }
+    },
+    {
+      "name": "底标",
+      "at": [
+        4,
+        2,
+        2
+      ],
+      "size": [
+        8,
+        1,
+        1
+      ],
+      "mat": "k",
+      "faces": {
+        "south": [
+          "kkookokk"
+        ]
+      }
+    },
+    {
+      "name": "开关",
+      "at": [
+        10,
+        4,
+        2
+      ],
+      "size": [
+        2,
+        2,
+        1
+      ],
+      "mat": "o"
+    },
+    {
+      "name": "接口",
+      "at": [
+        4,
+        4,
+        2
+      ],
+      "size": [
+        5,
+        2,
+        1
+      ],
+      "mat": "k",
+      "faces": {
+        "south": [
+          "twttt",
+          "bkbkb"
+        ]
+      }
+    },
+    {
+      "name": "盖板",
+      "at": [
+        1,
+        13,
+        2
+      ],
+      "size": [
+        14,
+        1,
+        12
+      ],
+      "mat": "t"
+    },
+    {
+      "name": "顶壳",
+      "at": [
+        2,
+        14,
+        3
+      ],
+      "size": [
+        12,
+        1,
+        10
+      ],
+      "mat": "s"
+    },
+    {
+      "name": "铰座",
+      "at": [
+        3,
+        15,
+        6
+      ],
+      "size": [
+        2,
+        2,
+        4
+      ],
+      "mat": "b"
+    },
+    {
+      "name": "铰座",
+      "at": [
+        11,
+        15,
+        6
+      ],
+      "size": [
+        2,
+        2,
+        4
+      ],
+      "mat": "b"
+    },
+    {
+      "name": "提手",
+      "at": [
+        3,
+        17,
+        7
+      ],
+      "size": [
+        10,
+        1,
+        2
+      ],
+      "mat": "k"
+    },
+    {
+      "name": "握把",
+      "at": [
+        5,
+        18,
+        7
+      ],
+      "size": [
+        6,
+        1,
+        2
+      ],
+      "mat": "s"
+    }
+  ]
+}

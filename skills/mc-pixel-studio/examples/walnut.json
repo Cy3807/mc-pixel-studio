@@ -1,0 +1,30 @@
+{
+  "id": "walnut",
+  "title": "胡桃木拼板",
+  "prompt": "$mc-pixel-studio 画 16×16 方块材质，写实木作胡桃木拼板，横向错缝，沉稳暖棕，沿木纹留两三道顺纹色带。采用连续干净的同色阶，拒绝黑描边、随机噪点和脏污。三个面一致、不透明、可平铺，附九宫格预览。",
+  "palette": {
+    "w": "865032",
+    "d": "533326",
+    "h": "b1794b"
+  },
+  "kind": "block",
+  "size": 16,
+  "side": [
+    "hhhhhhhdhhhhhhhd",
+    "wwwwwwwdwwwwwwwd",
+    "wwwddwwdwwwwwwwd",
+    "wwwwwwwdwwwhhhwd",
+    "wwwwwwwdwwwwwwwd",
+    "wwhhwwwdwwwwwwwd",
+    "wwwwwwwdwwwwwwwd",
+    "dddddddddddddddd",
+    "hhhdhhhhhhhdhhhh",
+    "wwwdwwwwwwwdwwww",
+    "dwwdwwwwwwwdwwwd",
+    "wwwdwwwhhhwdwwww",
+    "wwwdwwwwwwwdwwww",
+    "wwwdwwwwwwwdwwhh",
+    "wwwdwwwwwwwdwwww",
+    "dddddddddddddddd"
+  ]
+}

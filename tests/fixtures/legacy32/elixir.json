@@ -1,0 +1,1361 @@
+{
+  "id": "elixir",
+  "title": "月光收集瓶",
+  "kind": "model",
+  "density": 32,
+  "prompt": "$mc-pixel-studio 带白色羽翼的厚底魔法瓶，紫蓝玻璃中盛着薄荷色星光，正面有金星。软木塞缠两层黄铜线，瓶塞顶立一弯金月。正背面分别画大星和小星群，瓶身高光连成整块，保留深色瓶底。 32× 像素密度，手绘像素簇，左上柔光，底部压暗。用同色阶画出体积，减少碎点，背面有设计。导出 Blockbench 工程、Java 模型和六面图集。 大面改用相邻色阶的分区光影，按材质补成簇纹样。玻璃里画气泡与折射，瓶底压暗。小翅膀拍动，顶端金色弯月在瓶塞上回旋。 另附四秒无缝循环的分组动画工程，底座固定。",
+  "boxes": [
+    {
+      "name": "瓶底",
+      "at": [
+        4,
+        0,
+        4
+      ],
+      "size": [
+        8,
+        1,
+        8
+      ],
+      "mat": "D",
+      "faces": {}
+    },
+    {
+      "name": "底圈",
+      "at": [
+        3,
+        1,
+        3
+      ],
+      "size": [
+        10,
+        1,
+        10
+      ],
+      "mat": "V",
+      "faces": {}
+    },
+    {
+      "name": "星露",
+      "at": [
+        3,
+        2,
+        3
+      ],
+      "size": [
+        10,
+        8,
+        10
+      ],
+      "mat": "M",
+      "faces": {
+        "south": [
+          "vvvvvvvvvvvvvvvvvvvv",
+          "VVVVVVVVVVVVVVVVVVVV",
+          "VmWWVVVVVVVVVVVVVVVV",
+          "VmWdddvvdddddddddddd",
+          "VmWddvWvdddddddddddd",
+          "Vmmmmmvmmmmmmmmmmmmm",
+          "VmttttttttttttttttTt",
+          "VmttttttWWtttttWttTt",
+          "VmtttttWtttWttWmWtTt",
+          "VmMMMMMtttWMMMMWMMTM",
+          "VmMMMMMMtmMMMMMMMMTM",
+          "VMMMMMMMMMMMMmMMMMTM",
+          "VMMMmmmMMMMMmWmMMMMM",
+          "VTTTTmTTTTTTTmTTTTTT",
+          "VTTTTTTTTTTTTTttTTTT",
+          "DDDDDDDDDDDDDDDDDDDD"
+        ],
+        "north": [
+          "vvvvvvvvvvvvvvvvvvvv",
+          "VVVVVVVVVVVVVVVVVVVV",
+          "VmWWVVVVVVVVVVVVVVVV",
+          "VmWdddvvdddddddddddd",
+          "VmWddvWvdddddddddddd",
+          "Vmmmmmvmmmmmmmmmmmmm",
+          "VmttttttttttttttttTt",
+          "VmttttttWWtttttWttTt",
+          "VmtttttWtttWttWmWtTt",
+          "VmMMMMMtttWMMMMWMMTM",
+          "VmMMMMMMtmMMMMMMMMTM",
+          "VMMMMMMMMMMMMmMMMMTM",
+          "VMMMmmmMMMMMmWmMMMMM",
+          "VTTTTmTTTTTTTmTTTTTT",
+          "VTTTTTTTTTTTTTttTTTT",
+          "DDDDDDDDDDDDDDDDDDDD"
+        ],
+        "east": [
+          "vvvvvvvvvvvvvvvvvvvv",
+          "VVVVVVVVVVVVVVVVVVVV",
+          "VmWWVVVVVVVVVVVVVVVV",
+          "VmWdddvvdddddddddddd",
+          "VmWddvWvdddddddddddd",
+          "Vmmmmmvmmmmmmmmmmmmm",
+          "VmttttttttttttttttTt",
+          "VmttttttWWtttttWttTt",
+          "VmtttttWtttWttWmWtTt",
+          "VmMMMMMtttWMMMMWMMTM",
+          "VmMMMMMMtmMMMMMMMMTM",
+          "VMMMMMMMMMMMMmMMMMTM",
+          "VMMMmmmMMMMMmWmMMMMM",
+          "VTTTTmTTTTTTTmTTTTTT",
+          "VTTTTTTTTTTTTTttTTTT",
+          "DDDDDDDDDDDDDDDDDDDD"
+        ],
+        "west": [
+          "vvvvvvvvvvvvvvvvvvvv",
+          "VVVVVVVVVVVVVVVVVVVV",
+          "VmWWVVVVVVVVVVVVVVVV",
+          "VmWdddvvdddddddddddd",
+          "VmWddvWvdddddddddddd",
+          "Vmmmmmvmmmmmmmmmmmmm",
+          "VmttttttttttttttttTt",
+          "VmttttttWWtttttWttTt",
+          "VmtttttWtttWttWmWtTt",
+          "VmMMMMMtttWMMMMWMMTM",
+          "VmMMMMMMtmMMMMMMMMTM",
+          "VMMMMMMMMMMMMmMMMMTM",
+          "VMMMmmmMMMMMmWmMMMMM",
+          "VTTTTmTTTTTTTmTTTTTT",
+          "VTTTTTTTTTTTTTttTTTT",
+          "DDDDDDDDDDDDDDDDDDDD"
+        ]
+      }
+    },
+    {
+      "name": "星心",
+      "at": [
+        6,
+        4,
+        2
+      ],
+      "size": [
+        3,
+        3,
+        1
+      ],
+      "mat": "Y",
+      "faces": {
+        "south": [
+          "..WW..",
+          ".WW...",
+          ".W....",
+          "......",
+          ".....y",
+          "..yy.."
+        ]
+      }
+    },
+    {
+      "name": "星角",
+      "at": [
+        5,
+        5,
+        2
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "mat": "Y",
+      "faces": {}
+    },
+    {
+      "name": "星角",
+      "at": [
+        9,
+        5,
+        2
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "mat": "Y",
+      "faces": {}
+    },
+    {
+      "name": "星角",
+      "at": [
+        7,
+        3,
+        2
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "mat": "y",
+      "faces": {}
+    },
+    {
+      "name": "星角",
+      "at": [
+        7,
+        7,
+        2
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "mat": "Y",
+      "faces": {}
+    },
+    {
+      "name": "瓶肩",
+      "at": [
+        4,
+        10,
+        4
+      ],
+      "size": [
+        8,
+        2,
+        8
+      ],
+      "mat": "V",
+      "faces": {
+        "south": [
+          "...v.........v..",
+          "..vWv.......vWv.",
+          "...v.........v..",
+          "................"
+        ],
+        "north": [
+          "...v.........v..",
+          "..vWv.......vWv.",
+          "...v.........v..",
+          "................"
+        ],
+        "east": [
+          "...v.........v..",
+          "..vWv.......vWv.",
+          "...v.........v..",
+          "................"
+        ],
+        "west": [
+          "...v.........v..",
+          "..vWv.......vWv.",
+          "...v.........v..",
+          "................"
+        ]
+      }
+    },
+    {
+      "name": "瓶口",
+      "at": [
+        5,
+        12,
+        5
+      ],
+      "size": [
+        6,
+        2,
+        6
+      ],
+      "mat": "d",
+      "faces": {
+        "south": [
+          "yyyyyyyyyyyy",
+          "YYYYYYYYYYYY",
+          "aaaaaaaaaaaa",
+          "VVVVVVVVVVVV"
+        ],
+        "north": [
+          "yyyyyyyyyyyy",
+          "YYYYYYYYYYYY",
+          "aaaaaaaaaaaa",
+          "VVVVVVVVVVVV"
+        ],
+        "east": [
+          "yyyyyyyyyyyy",
+          "YYYYYYYYYYYY",
+          "aaaaaaaaaaaa",
+          "VVVVVVVVVVVV"
+        ],
+        "west": [
+          "yyyyyyyyyyyy",
+          "YYYYYYYYYYYY",
+          "aaaaaaaaaaaa",
+          "VVVVVVVVVVVV"
+        ]
+      }
+    },
+    {
+      "name": "塞子",
+      "at": [
+        6,
+        14,
+        6
+      ],
+      "size": [
+        4,
+        2,
+        4
+      ],
+      "mat": "N",
+      "faces": {
+        "south": [
+          "AAAAAAAA",
+          "NNNNNNNN",
+          "yyyyyyyy",
+          "nnnnnnnn"
+        ],
+        "north": [
+          "AAAAAAAA",
+          "NNNNNNNN",
+          "yyyyyyyy",
+          "nnnnnnnn"
+        ],
+        "east": [
+          "AAAAAAAA",
+          "NNNNNNNN",
+          "yyyyyyyy",
+          "nnnnnnnn"
+        ],
+        "west": [
+          "AAAAAAAA",
+          "NNNNNNNN",
+          "yyyyyyyy",
+          "nnnnnnnn"
+        ]
+      }
+    },
+    {
+      "name": "月座",
+      "at": [
+        7,
+        16,
+        7
+      ],
+      "size": [
+        2,
+        1,
+        2
+      ],
+      "mat": "y",
+      "faces": {}
+    },
+    {
+      "name": "月下弦",
+      "at": [
+        6,
+        17,
+        7
+      ],
+      "size": [
+        5,
+        1,
+        2
+      ],
+      "mat": "y",
+      "faces": {
+        "south": [
+          "wwwwwYYYYY",
+          "YYYYYyyyyy"
+        ]
+      }
+    },
+    {
+      "name": "弧下",
+      "at": [
+        5,
+        18,
+        7
+      ],
+      "size": [
+        3,
+        1,
+        2
+      ],
+      "mat": "Y",
+      "faces": {
+        "south": [
+          "wwwYYY",
+          "YYYyyy"
+        ]
+      }
+    },
+    {
+      "name": "月",
+      "at": [
+        4,
+        19,
+        7
+      ],
+      "size": [
+        2,
+        3,
+        2
+      ],
+      "mat": "Y",
+      "faces": {
+        "south": [
+          "wwYY",
+          "YYyy",
+          "....",
+          "....",
+          "....",
+          "...."
+        ]
+      }
+    },
+    {
+      "name": "弧上",
+      "at": [
+        5,
+        22,
+        7
+      ],
+      "size": [
+        3,
+        1,
+        2
+      ],
+      "mat": "Y",
+      "faces": {
+        "south": [
+          "wwwYYY",
+          "YYYyyy"
+        ]
+      }
+    },
+    {
+      "name": "上弦",
+      "at": [
+        6,
+        23,
+        7
+      ],
+      "size": [
+        4,
+        1,
+        2
+      ],
+      "mat": "w",
+      "faces": {
+        "south": [
+          "wwwwYYYY",
+          "YYYYyyyy"
+        ]
+      }
+    },
+    {
+      "name": "下尖",
+      "at": [
+        10,
+        18,
+        7
+      ],
+      "size": [
+        2,
+        1,
+        2
+      ],
+      "mat": "Y",
+      "faces": {
+        "south": [
+          "wwYY",
+          "YYyy"
+        ]
+      }
+    },
+    {
+      "name": "上尖",
+      "at": [
+        9,
+        22,
+        7
+      ],
+      "size": [
+        2,
+        1,
+        2
+      ],
+      "mat": "Y",
+      "faces": {
+        "south": [
+          "wwYY",
+          "YYyy"
+        ]
+      }
+    },
+    {
+      "name": "挂扣",
+      "at": [
+        8,
+        11,
+        3
+      ],
+      "size": [
+        1,
+        2,
+        1
+      ],
+      "mat": "Y",
+      "faces": {}
+    },
+    {
+      "name": "羽片",
+      "at": [
+        2,
+        5,
+        6
+      ],
+      "size": [
+        1,
+        6,
+        3
+      ],
+      "mat": "W",
+      "faces": {
+        "south": [
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "mm",
+          "vv",
+          "VV"
+        ],
+        "north": [
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "mm",
+          "vv",
+          "VV"
+        ],
+        "east": [
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "mmmmmm",
+          "vvvvvv",
+          "VVVVVV"
+        ],
+        "west": [
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "mmmmmm",
+          "vvvvvv",
+          "VVVVVV"
+        ]
+      }
+    },
+    {
+      "name": "羽片",
+      "at": [
+        1,
+        7,
+        6
+      ],
+      "size": [
+        1,
+        5,
+        3
+      ],
+      "mat": "W",
+      "faces": {
+        "south": [
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "mm",
+          "vv",
+          "VV"
+        ],
+        "north": [
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "mm",
+          "vv",
+          "VV"
+        ],
+        "east": [
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "mmmmmm",
+          "vvvvvv",
+          "VVVVVV"
+        ],
+        "west": [
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "mmmmmm",
+          "vvvvvv",
+          "VVVVVV"
+        ]
+      }
+    },
+    {
+      "name": "羽片",
+      "at": [
+        0,
+        10,
+        6
+      ],
+      "size": [
+        1,
+        3,
+        3
+      ],
+      "mat": "W",
+      "faces": {
+        "south": [
+          "WW",
+          "WW",
+          "WW",
+          "mm",
+          "vv",
+          "VV"
+        ],
+        "north": [
+          "WW",
+          "WW",
+          "WW",
+          "mm",
+          "vv",
+          "VV"
+        ],
+        "east": [
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "mmmmmm",
+          "vvvvvv",
+          "VVVVVV"
+        ],
+        "west": [
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "mmmmmm",
+          "vvvvvv",
+          "VVVVVV"
+        ]
+      }
+    },
+    {
+      "name": "羽片",
+      "at": [
+        13,
+        5,
+        6
+      ],
+      "size": [
+        1,
+        6,
+        3
+      ],
+      "mat": "W",
+      "faces": {
+        "south": [
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "mm",
+          "vv",
+          "VV"
+        ],
+        "north": [
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "mm",
+          "vv",
+          "VV"
+        ],
+        "east": [
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "mmmmmm",
+          "vvvvvv",
+          "VVVVVV"
+        ],
+        "west": [
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "mmmmmm",
+          "vvvvvv",
+          "VVVVVV"
+        ]
+      }
+    },
+    {
+      "name": "羽片",
+      "at": [
+        14,
+        7,
+        6
+      ],
+      "size": [
+        1,
+        5,
+        3
+      ],
+      "mat": "W",
+      "faces": {
+        "south": [
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "mm",
+          "vv",
+          "VV"
+        ],
+        "north": [
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "mm",
+          "vv",
+          "VV"
+        ],
+        "east": [
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "mmmmmm",
+          "vvvvvv",
+          "VVVVVV"
+        ],
+        "west": [
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "mmmmmm",
+          "vvvvvv",
+          "VVVVVV"
+        ]
+      }
+    },
+    {
+      "name": "羽片",
+      "at": [
+        15,
+        10,
+        6
+      ],
+      "size": [
+        1,
+        3,
+        3
+      ],
+      "mat": "W",
+      "faces": {
+        "south": [
+          "WW",
+          "WW",
+          "WW",
+          "mm",
+          "vv",
+          "VV"
+        ],
+        "north": [
+          "WW",
+          "WW",
+          "WW",
+          "mm",
+          "vv",
+          "VV"
+        ],
+        "east": [
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "mmmmmm",
+          "vvvvvv",
+          "VVVVVV"
+        ],
+        "west": [
+          "WWWWWW",
+          "WWWWWW",
+          "WWWWWW",
+          "mmmmmm",
+          "vvvvvv",
+          "VVVVVV"
+        ]
+      }
+    }
+  ],
+  "palette": {
+    "A": "ffc482",
+    "D": "343460",
+    "M": "48c9cc",
+    "N": "be7154",
+    "T": "3173b0",
+    "V": "7969c9",
+    "W": "fffaf1",
+    "Y": "ffe47d",
+    "a": "bd663b",
+    "d": "514c82",
+    "m": "9bf4d9",
+    "n": "895047",
+    "t": "69e7ea",
+    "v": "b299fb",
+    "w": "ffe9ba",
+    "y": "f7aa3f"
+  },
+  "finish": "facets",
+  "motion": {
+    "seconds": 4,
+    "groups": [
+      {
+        "name": "moon",
+        "parts": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "pivot": [
+          8,
+          17,
+          8
+        ],
+        "axis": "y",
+        "keys": [
+          [
+            0,
+            0
+          ],
+          [
+            0.18,
+            4.393
+          ],
+          [
+            0.37,
+            15.893
+          ],
+          [
+            0.55,
+            30.107
+          ],
+          [
+            0.74,
+            41.607
+          ],
+          [
+            0.92,
+            46
+          ],
+          [
+            1.12,
+            35.496
+          ],
+          [
+            1.32,
+            7.996
+          ],
+          [
+            1.53,
+            -25.996
+          ],
+          [
+            1.73,
+            -53.496
+          ],
+          [
+            1.93,
+            -64
+          ],
+          [
+            2.13,
+            -54.164
+          ],
+          [
+            2.33,
+            -28.414
+          ],
+          [
+            2.52,
+            3.414
+          ],
+          [
+            2.72,
+            29.164
+          ],
+          [
+            2.92,
+            39
+          ],
+          [
+            3.14,
+            35.276
+          ],
+          [
+            3.35,
+            25.526
+          ],
+          [
+            3.57,
+            13.474
+          ],
+          [
+            3.78,
+            3.724
+          ],
+          [
+            4,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "wing_left",
+        "parts": [
+          20,
+          21,
+          22
+        ],
+        "pivot": [
+          3,
+          6,
+          7
+        ],
+        "axis": "z",
+        "keys": [
+          [
+            0.0,
+            0
+          ],
+          [
+            0.1,
+            2.674
+          ],
+          [
+            0.2,
+            9.674
+          ],
+          [
+            0.3,
+            18.326
+          ],
+          [
+            0.4,
+            25.326
+          ],
+          [
+            0.5,
+            28
+          ],
+          [
+            0.6,
+            25.326
+          ],
+          [
+            0.7,
+            18.326
+          ],
+          [
+            0.8,
+            9.674
+          ],
+          [
+            0.9,
+            2.674
+          ],
+          [
+            1.0,
+            0
+          ],
+          [
+            1.1,
+            2.674
+          ],
+          [
+            1.2,
+            9.674
+          ],
+          [
+            1.3,
+            18.326
+          ],
+          [
+            1.4,
+            25.326
+          ],
+          [
+            1.5,
+            28
+          ],
+          [
+            1.6,
+            25.326
+          ],
+          [
+            1.7,
+            18.326
+          ],
+          [
+            1.8,
+            9.674
+          ],
+          [
+            1.9,
+            2.674
+          ],
+          [
+            2.0,
+            0
+          ],
+          [
+            2.1,
+            2.674
+          ],
+          [
+            2.2,
+            9.674
+          ],
+          [
+            2.3,
+            18.326
+          ],
+          [
+            2.4,
+            25.326
+          ],
+          [
+            2.5,
+            28
+          ],
+          [
+            2.6,
+            25.326
+          ],
+          [
+            2.7,
+            18.326
+          ],
+          [
+            2.8,
+            9.674
+          ],
+          [
+            2.9,
+            2.674
+          ],
+          [
+            3.0,
+            0
+          ],
+          [
+            3.1,
+            2.674
+          ],
+          [
+            3.2,
+            9.674
+          ],
+          [
+            3.3,
+            18.326
+          ],
+          [
+            3.4,
+            25.326
+          ],
+          [
+            3.5,
+            28
+          ],
+          [
+            3.6,
+            25.326
+          ],
+          [
+            3.7,
+            18.326
+          ],
+          [
+            3.8,
+            9.674
+          ],
+          [
+            3.9,
+            2.674
+          ],
+          [
+            4.0,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "wing_right",
+        "parts": [
+          23,
+          24,
+          25
+        ],
+        "pivot": [
+          13,
+          6,
+          7
+        ],
+        "axis": "z",
+        "keys": [
+          [
+            0.0,
+            0
+          ],
+          [
+            0.1,
+            -2.674
+          ],
+          [
+            0.2,
+            -9.674
+          ],
+          [
+            0.3,
+            -18.326
+          ],
+          [
+            0.4,
+            -25.326
+          ],
+          [
+            0.5,
+            -28
+          ],
+          [
+            0.6,
+            -25.326
+          ],
+          [
+            0.7,
+            -18.326
+          ],
+          [
+            0.8,
+            -9.674
+          ],
+          [
+            0.9,
+            -2.674
+          ],
+          [
+            1.0,
+            0
+          ],
+          [
+            1.1,
+            -2.674
+          ],
+          [
+            1.2,
+            -9.674
+          ],
+          [
+            1.3,
+            -18.326
+          ],
+          [
+            1.4,
+            -25.326
+          ],
+          [
+            1.5,
+            -28
+          ],
+          [
+            1.6,
+            -25.326
+          ],
+          [
+            1.7,
+            -18.326
+          ],
+          [
+            1.8,
+            -9.674
+          ],
+          [
+            1.9,
+            -2.674
+          ],
+          [
+            2.0,
+            0
+          ],
+          [
+            2.1,
+            -2.674
+          ],
+          [
+            2.2,
+            -9.674
+          ],
+          [
+            2.3,
+            -18.326
+          ],
+          [
+            2.4,
+            -25.326
+          ],
+          [
+            2.5,
+            -28
+          ],
+          [
+            2.6,
+            -25.326
+          ],
+          [
+            2.7,
+            -18.326
+          ],
+          [
+            2.8,
+            -9.674
+          ],
+          [
+            2.9,
+            -2.674
+          ],
+          [
+            3.0,
+            0
+          ],
+          [
+            3.1,
+            -2.674
+          ],
+          [
+            3.2,
+            -9.674
+          ],
+          [
+            3.3,
+            -18.326
+          ],
+          [
+            3.4,
+            -25.326
+          ],
+          [
+            3.5,
+            -28
+          ],
+          [
+            3.6,
+            -25.326
+          ],
+          [
+            3.7,
+            -18.326
+          ],
+          [
+            3.8,
+            -9.674
+          ],
+          [
+            3.9,
+            -2.674
+          ],
+          [
+            4.0,
+            0
+          ]
+        ]
+      }
+    ]
+  }
+}

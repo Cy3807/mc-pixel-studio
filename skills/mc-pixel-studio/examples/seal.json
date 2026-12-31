@@ -1,0 +1,37 @@
+{
+  "id": "seal",
+  "title": "叶芽信",
+  "kind": "item",
+  "size": 16,
+  "palette": {
+    "k": "213e42",
+    "d": "25716a",
+    "g": "45b38b",
+    "l": "83d9aa",
+    "m": "b3efc1",
+    "w": "fff7da",
+    "h": "f2d9ae",
+    "r": "ed5049",
+    "R": "c33342",
+    "p": "ff9783"
+  },
+  "prompt": "$mc-pixel-studio 原生 16×16，斜封奶白信件，绿色双叶与一颗红蜡封。大色簇，单侧受光，轮廓清楚。背景透明。",
+  "art": [
+    "................",
+    "................",
+    "....gg....gg....",
+    "....gllggllg....",
+    ".....gggggg.....",
+    ".dddddddddddddd.",
+    ".dwwwwwwwwwwwwd.",
+    ".dhhwwwwwwwwhhd.",
+    ".dwwhhwwwwhhwwd.",
+    ".dwwwwrrrrwwwwd.",
+    ".dwwwwrprrwwwwd.",
+    ".dwwwwrRRrwwwwd.",
+    ".dhhhhhhhhhhhhd.",
+    ".dddddddddddddd.",
+    "................",
+    "................"
+  ]
+}

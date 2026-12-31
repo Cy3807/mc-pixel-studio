@@ -1,0 +1,33 @@
+{
+  "id": "moss",
+  "title": "野花苔毯",
+  "prompt": "$mc-pixel-studio 画一张 16×16 四向平铺的方块材质，三叶草簇铺满苔绿地毯，中央绣一朵黄蕊白花。三个面同纹，低对比底色，不加杂点，附平铺预览。",
+  "kind": "block",
+  "size": 16,
+  "palette": {
+    "G": "4e996c",
+    "g": "72b874",
+    "l": "add67e",
+    "m": "94cc76",
+    "w": "fff0ce",
+    "y": "ffb646"
+  },
+  "side": [
+    "GGGGGGGGGGGGGGGG",
+    "GGGgGGGGGGGgGGGG",
+    "GGgmgGGGGGgmgGGG",
+    "GglmggGGGglmggGG",
+    "GGgggggGGGgggggG",
+    "GGGgmgGwGGGgmgGG",
+    "GGGGgGwwwGGGgGGG",
+    "GGGGGwwywwGGGGGG",
+    "GGGGGGwwwGGGGGGG",
+    "GGGgGGGwGGGgGGGG",
+    "GGgmgGGGGGgmgGGG",
+    "GglmggGGGglmggGG",
+    "GGgggggGGGgggggG",
+    "GGGgmgGGGGGgmgGG",
+    "GGGGgGGGGGGGgGGG",
+    "GGGGGGGGGGGGGGGG"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "nightfall",
+  "title": "星盘地砖",
+  "prompt": "$mc-pixel-studio 画一张 16×16 四向平铺的方块材质，靛紫星空砖，金星外绕紫罗兰菱形，四角嵌极小的薄荷色星光。三个面同纹，低对比底色，不加杂点，附平铺预览。",
+  "kind": "block",
+  "size": 16,
+  "palette": {
+    "D": "343460",
+    "V": "7969c9",
+    "Y": "ffe47d",
+    "d": "514c82",
+    "m": "9bf4d9",
+    "v": "b299fb",
+    "y": "f7aa3f"
+  },
+  "side": [
+    "DDDDDDDDDDDDDDDD",
+    "DDdDDDDDDDDDDdDD",
+    "DdmdDDDDDDDDdmdD",
+    "DDdDDDDDDDDDDdDD",
+    "DDDDDDDDDDDDDDDD",
+    "DDDDDDDDVDDDDDDD",
+    "DDDDDDDVvVDDDDDD",
+    "DDDDDDVvyvVDDDDD",
+    "DDDDDVvyYyvVDDDD",
+    "DDDDDDVvyvVDDDDD",
+    "DDDDDDDVvVDDDDDD",
+    "DDDDDDDDVDDDDDDD",
+    "DDdDDDDDDDDDDdDD",
+    "DdmdDDDDDDDDdmdD",
+    "DDdDDDDDDDDDDdDD",
+    "DDDDDDDDDDDDDDDD"
+  ]
+}

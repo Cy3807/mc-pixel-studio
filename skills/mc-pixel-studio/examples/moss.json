@@ -1,0 +1,37 @@
+{
+  "id": "moss",
+  "title": "薄荷芽",
+  "kind": "block",
+  "size": 16,
+  "palette": {
+    "k": "213e42",
+    "d": "25716a",
+    "g": "45b38b",
+    "l": "83d9aa",
+    "m": "b3efc1",
+    "w": "fff7da",
+    "h": "f2d9ae",
+    "r": "ed5049",
+    "R": "c33342",
+    "p": "ff9783"
+  },
+  "prompt": "$mc-pixel-studio 原生 16×16，浅薄荷绿底，两片朝上舒展的深绿嫩叶。大色簇，单侧受光，轮廓清楚。四边留底色以平铺。",
+  "side": [
+    "mmmmmmmmmmmmmmmm",
+    "mmmmmmmmmmmmmmmm",
+    "mmmmmmmmmmmmmmmm",
+    "mmmmmmmmmmmmmmmm",
+    "mmggggmmmmggggmm",
+    "mmgggggmmgggggmm",
+    "mmmggggmmggggmmm",
+    "mmmmgggddgggmmmm",
+    "mmmmmmddddmmmmmm",
+    "mmmmmmmddmmmmmmm",
+    "mmmmmmmddmmmmmmm",
+    "mmmmmmmmmmmmmmmm",
+    "mmmmmmmmmmmmmmmm",
+    "mmmmmmmmmmmmmmmm",
+    "mmmmmmmmmmmmmmmm",
+    "mmmmmmmmmmmmmmmm"
+  ]
+}

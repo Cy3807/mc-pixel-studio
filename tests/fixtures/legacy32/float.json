@@ -1,0 +1,942 @@
+{
+  "id": "float",
+  "title": "草莓云朵苏打",
+  "kind": "model",
+  "density": 32,
+  "prompt": "$mc-pixel-studio 做一杯草莓奶油苏打，分层莓酱和半透明感的玻璃，杯上有小兔头像商标，奶油漩涡上插红白条纹吸管和整颗薄荷草莓，右边做弓形把手，配糖霜小托碟。 32× 像素密度，手绘像素簇，左上柔光，底部压暗。用同色阶画出体积，减少碎点，背面有设计。导出 Blockbench 工程、Java 模型和六面图集。 大面改用相邻色阶的分区光影，按材质补成簇纹样。杯壁加气泡和草莓果粒，吸管与薄荷叶交错晃动。 另附四秒无缝循环的分组动画工程，底座固定。",
+  "boxes": [
+    {
+      "name": "杯碟",
+      "at": [
+        1,
+        0,
+        2
+      ],
+      "size": [
+        14,
+        1,
+        12
+      ],
+      "mat": "R",
+      "faces": {}
+    },
+    {
+      "name": "糖霜边",
+      "at": [
+        1,
+        1,
+        2
+      ],
+      "size": [
+        14,
+        1,
+        12
+      ],
+      "mat": "p",
+      "faces": {
+        "south": [
+          "WWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+          "hhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+        ],
+        "north": [
+          "WWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+          "hhhhhhhhhhhhhhhhhhhhhhhhhhhh"
+        ],
+        "east": [
+          "WWWWWWWWWWWWWWWWWWWWWWWW",
+          "hhhhhhhhhhhhhhhhhhhhhhhh"
+        ],
+        "west": [
+          "WWWWWWWWWWWWWWWWWWWWWWWW",
+          "hhhhhhhhhhhhhhhhhhhhhhhh"
+        ]
+      }
+    },
+    {
+      "name": "杯脚",
+      "at": [
+        3,
+        2,
+        4
+      ],
+      "size": [
+        8,
+        1,
+        8
+      ],
+      "mat": "h",
+      "faces": {}
+    },
+    {
+      "name": "莓果牛奶",
+      "at": [
+        2,
+        3,
+        4
+      ],
+      "size": [
+        9,
+        9,
+        8
+      ],
+      "mat": "p",
+      "faces": {
+        "south": [
+          "WWWWWWWWWWWWWWWWWW",
+          "WWWWWWWWWWWWWWWWWW",
+          "hWWhhhhhhhhhhhhhhh",
+          "hWWhhhWWhhWWhhhhhh",
+          "hWWhhhWphhpWhhhhhh",
+          "pWWpppWppppWpppphp",
+          "pWWppWWWWWWWWppphp",
+          "pWpppWkWWWWkWppphp",
+          "PWPPPWkWKKWkWPPPhP",
+          "PWPPPWpWWWWpWPPPhP",
+          "PWPPPPwhhhhwPPPPhP",
+          "PWPPrrPPPrrPPPPPhP",
+          "PWPPrrprrrppPPPPhP",
+          "rWrrRrrRPrRrrrrrhr",
+          "rWrPRrPPWrRrrprrhr",
+          "rrrrPrrrRRrrrRRrrr",
+          "PPPPPPPPPPPPPPPPPP",
+          "PPPPPPPPPPPPPPPPPP"
+        ],
+        "north": [
+          "WWWWWWWWWWWWWWWWWW",
+          "WWWWWWWWWWWWWWWWWW",
+          "hWWhhhhhhhhhhhhhhh",
+          "hWWhhhhhhhhhWWhhhh",
+          "hWWhhhhWWhhWhhhhhh",
+          "pWWpppWphWppWppphp",
+          "pWWppppWWppppppphp",
+          "pWpppppppppWWppphp",
+          "PWPPPPPPPPWPPWPPhP",
+          "PWPPPPWPPPPWWPPPhP",
+          "PWPPPWPWPPPPPPPPhP",
+          "PWPPrrWPPrrPPPPPhP",
+          "PWPPrrPPPrPPPPPPhP",
+          "rWrrRrrrrRrrrrrrhr",
+          "rWrrrrrrrrrrrrrrhr",
+          "rrrrrrrrrrrrrrrrrr",
+          "PPPPPPPPPPPPPPPPPP",
+          "PPPPPPPPPPPPPPPPPP"
+        ],
+        "east": [
+          "WWWWWWWWWWWWWWWW",
+          "WWWWWWWWWWWWWWWW",
+          "hWWhhhhhhhhhhhhh",
+          "hWWhhhhhhhhhWWhh",
+          "hWWhhhhWWhhWhhhh",
+          "pWWpppWphWppWphp",
+          "pWWppppWWppppphp",
+          "pWpppppppppWWphp",
+          "PWPPPPPPPPWPPWhP",
+          "PWPPPPWPPPPWWPhP",
+          "PWPPPWPWPPPPPPhP",
+          "PWPPrrWPPrrPPPhP",
+          "PWPPrrPPPrPPPPhP",
+          "rWrrRrrrrRrrrrhr",
+          "rWrrrrrrrrrrrrhr",
+          "rrrrrrrrrrrrrrrr",
+          "PPPPPPPPPPPPPPPP",
+          "PPPPPPPPPPPPPPPP"
+        ],
+        "west": [
+          "WWWWWWWWWWWWWWWW",
+          "WWWWWWWWWWWWWWWW",
+          "hWWhhhhhhhhhhhhh",
+          "hWWhhhhhhhhhWWhh",
+          "hWWhhhhWWhhWhhhh",
+          "pWWpppWphWppWphp",
+          "pWWppppWWppppphp",
+          "pWpppppppppWWphp",
+          "PWPPPPPPPPWPPWhP",
+          "PWPPPPWPPPPWWPhP",
+          "PWPPPWPWPPPPPPhP",
+          "PWPPrrWPPrrPPPhP",
+          "PWPPrrPPPrPPPPhP",
+          "rWrrRrrrrRrrrrhr",
+          "rWrrrrrrrrrrrrhr",
+          "rrrrrrrrrrrrrrrr",
+          "PPPPPPPPPPPPPPPP",
+          "PPPPPPPPPPPPPPPP"
+        ]
+      }
+    },
+    {
+      "name": "杯耳",
+      "at": [
+        11,
+        4,
+        6
+      ],
+      "size": [
+        3,
+        1,
+        4
+      ],
+      "mat": "h",
+      "faces": {}
+    },
+    {
+      "name": "杯耳",
+      "at": [
+        11,
+        10,
+        6
+      ],
+      "size": [
+        3,
+        1,
+        4
+      ],
+      "mat": "h",
+      "faces": {}
+    },
+    {
+      "name": "杯把",
+      "at": [
+        14,
+        5,
+        6
+      ],
+      "size": [
+        1,
+        5,
+        4
+      ],
+      "mat": "p",
+      "faces": {
+        "east": [
+          "hWWhpppp",
+          "hWhppppp",
+          "hhppppPP",
+          "hh.ppPPP",
+          "hh..ppPP",
+          "h....pPP",
+          "h..pppPP",
+          "hh.pppPP",
+          "hhppppPP",
+          "hhhpppPP"
+        ],
+        "west": [
+          "hWWhpppp",
+          "hWhppppp",
+          "hhppppPP",
+          "hh.ppPPP",
+          "hh..ppPP",
+          "h....pPP",
+          "h..pppPP",
+          "hh.pppPP",
+          "hhppppPP",
+          "hhhpppPP"
+        ]
+      }
+    },
+    {
+      "name": "杯沿",
+      "at": [
+        14,
+        4,
+        6
+      ],
+      "size": [
+        1,
+        1,
+        4
+      ],
+      "mat": "p",
+      "faces": {}
+    },
+    {
+      "name": "杯沿",
+      "at": [
+        14,
+        10,
+        6
+      ],
+      "size": [
+        1,
+        1,
+        4
+      ],
+      "mat": "p",
+      "faces": {}
+    },
+    {
+      "name": "玻璃边",
+      "at": [
+        1,
+        12,
+        3
+      ],
+      "size": [
+        11,
+        1,
+        10
+      ],
+      "mat": "h",
+      "faces": {
+        "up": [
+          "......................",
+          ".WWWWWWWWWwwwwwwwwwww.",
+          ".Www...............wp.",
+          "......................",
+          "......................",
+          "......................",
+          "......................",
+          "......................",
+          "......................",
+          "......................",
+          "......................",
+          "......................",
+          "......................",
+          "......................",
+          "......................",
+          "......................",
+          "......................",
+          "......................",
+          "......................",
+          "......................"
+        ]
+      }
+    },
+    {
+      "name": "草莓淋酱",
+      "at": [
+        2,
+        13,
+        4
+      ],
+      "size": [
+        9,
+        1,
+        8
+      ],
+      "mat": "r",
+      "faces": {}
+    },
+    {
+      "name": "奶油",
+      "at": [
+        2,
+        14,
+        4
+      ],
+      "size": [
+        9,
+        2,
+        8
+      ],
+      "mat": "W",
+      "faces": {
+        "south": [
+          "WWWWWWWWWWWWWWWWWW",
+          "WWWWWWWWWWWWWWWWWW",
+          "wWWWWwwWwWWWWwwWwW",
+          "hhwwhhhhhhwwhhhhhh"
+        ],
+        "north": [
+          "WWWWWWWWWWWWWWWWWW",
+          "WWWWWWWWWWWWWWWWWW",
+          "wWWWWwwWwWWWWwwWwW",
+          "hhwwhhhhhhwwhhhhhh"
+        ],
+        "east": [
+          "WWWWWWWWWWWWWWWW",
+          "WWWWWWWWWWWWWWWW",
+          "wWWWWwwWwWWWWwwW",
+          "hhwwhhhhhhwwhhhh"
+        ],
+        "west": [
+          "WWWWWWWWWWWWWWWW",
+          "WWWWWWWWWWWWWWWW",
+          "wWWWWwwWwWWWWwwW",
+          "hhwwhhhhhhwwhhhh"
+        ]
+      }
+    },
+    {
+      "name": "旋纹",
+      "at": [
+        3,
+        16,
+        5
+      ],
+      "size": [
+        7,
+        2,
+        6
+      ],
+      "mat": "w",
+      "faces": {
+        "south": [
+          "WWWWWWWWWWWWWW",
+          "WWWWWWWWWWWWWW",
+          "wWWWWwwWwWWWWw",
+          "hhwwhhhhhhwwhh"
+        ],
+        "north": [
+          "WWWWWWWWWWWWWW",
+          "WWWWWWWWWWWWWW",
+          "wWWWWwwWwWWWWw",
+          "hhwwhhhhhhwwhh"
+        ],
+        "east": [
+          "WWWWWWWWWWWW",
+          "WWWWWWWWWWWW",
+          "wWWWWwwWwWWW",
+          "hhwwhhhhhhww"
+        ],
+        "west": [
+          "WWWWWWWWWWWW",
+          "WWWWWWWWWWWW",
+          "wWWWWwwWwWWW",
+          "hhwwhhhhhhww"
+        ]
+      }
+    },
+    {
+      "name": "奶油顶",
+      "at": [
+        5,
+        18,
+        6
+      ],
+      "size": [
+        4,
+        1,
+        3
+      ],
+      "mat": "W",
+      "faces": {}
+    },
+    {
+      "name": "草莓",
+      "at": [
+        3,
+        18,
+        3
+      ],
+      "size": [
+        4,
+        2,
+        3
+      ],
+      "mat": "r",
+      "faces": {
+        "east": [
+          ".Y..Y.",
+          "......",
+          "....Y.",
+          "..Y..."
+        ],
+        "south": [
+          "PPPP...R",
+          ".W..Y..R",
+          "..Y..YR.",
+          "RRRRRRRR"
+        ]
+      }
+    },
+    {
+      "name": "果蒂",
+      "at": [
+        4,
+        20,
+        3
+      ],
+      "size": [
+        2,
+        1,
+        3
+      ],
+      "mat": "G",
+      "faces": {}
+    },
+    {
+      "name": "嫩叶",
+      "at": [
+        6,
+        20,
+        4
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "mat": "g",
+      "faces": {}
+    },
+    {
+      "name": "嫩叶",
+      "at": [
+        3,
+        20,
+        4
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "mat": "l",
+      "faces": {}
+    },
+    {
+      "name": "条纹吸管",
+      "at": [
+        9,
+        18,
+        9
+      ],
+      "size": [
+        1,
+        5,
+        2
+      ],
+      "mat": "r",
+      "faces": {
+        "south": [
+          "rr",
+          "rr",
+          "WW",
+          "WW",
+          "rr",
+          "rr",
+          "WW",
+          "WW",
+          "rr",
+          "rr"
+        ],
+        "north": [
+          "rr",
+          "rr",
+          "WW",
+          "WW",
+          "rr",
+          "rr",
+          "WW",
+          "WW",
+          "rr",
+          "rr"
+        ],
+        "east": [
+          "rrrr",
+          "rrrr",
+          "WWWW",
+          "WWWW",
+          "rrrr",
+          "rrrr",
+          "WWWW",
+          "WWWW",
+          "rrrr",
+          "rrrr"
+        ],
+        "west": [
+          "rrrr",
+          "rrrr",
+          "WWWW",
+          "WWWW",
+          "rrrr",
+          "rrrr",
+          "WWWW",
+          "WWWW",
+          "rrrr",
+          "rrrr"
+        ]
+      }
+    },
+    {
+      "name": "弯管",
+      "at": [
+        10,
+        22,
+        9
+      ],
+      "size": [
+        2,
+        1,
+        2
+      ],
+      "mat": "w",
+      "faces": {}
+    },
+    {
+      "name": "吸管口",
+      "at": [
+        12,
+        22,
+        9
+      ],
+      "size": [
+        1,
+        1,
+        2
+      ],
+      "mat": "r",
+      "faces": {}
+    },
+    {
+      "name": "薄荷叶",
+      "at": [
+        7,
+        19,
+        6
+      ],
+      "size": [
+        2,
+        1,
+        2
+      ],
+      "mat": "g",
+      "faces": {}
+    },
+    {
+      "name": "嫩芽",
+      "at": [
+        8,
+        20,
+        6
+      ],
+      "size": [
+        2,
+        1,
+        2
+      ],
+      "mat": "l",
+      "faces": {}
+    },
+    {
+      "name": "莓酱滴",
+      "at": [
+        3,
+        11,
+        3
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "mat": "r",
+      "faces": {}
+    },
+    {
+      "name": "莓酱滴",
+      "at": [
+        4,
+        10,
+        3
+      ],
+      "size": [
+        1,
+        2,
+        1
+      ],
+      "mat": "P",
+      "faces": {}
+    }
+  ],
+  "palette": {
+    "G": "24916d",
+    "K": "562e3b",
+    "P": "ff8192",
+    "R": "ba304b",
+    "W": "fffaf1",
+    "Y": "ffe27a",
+    "g": "65be77",
+    "h": "ffd9ca",
+    "k": "372237",
+    "l": "b8ed79",
+    "p": "ffafac",
+    "r": "ed485d",
+    "w": "fff0ce"
+  },
+  "finish": "facets",
+  "motion": {
+    "seconds": 4,
+    "groups": [
+      {
+        "name": "straw",
+        "parts": [
+          18,
+          19,
+          20
+        ],
+        "pivot": [
+          9.5,
+          18,
+          10
+        ],
+        "axis": "z",
+        "keys": [
+          [
+            0,
+            0
+          ],
+          [
+            0.16,
+            -1.719
+          ],
+          [
+            0.32,
+            -6.219
+          ],
+          [
+            0.48,
+            -11.781
+          ],
+          [
+            0.64,
+            -16.281
+          ],
+          [
+            0.8,
+            -18
+          ],
+          [
+            0.93,
+            -15.708
+          ],
+          [
+            1.06,
+            -9.708
+          ],
+          [
+            1.19,
+            -2.292
+          ],
+          [
+            1.32,
+            3.708
+          ],
+          [
+            1.45,
+            6
+          ],
+          [
+            1.57,
+            4.377
+          ],
+          [
+            1.69,
+            0.127
+          ],
+          [
+            1.81,
+            -5.127
+          ],
+          [
+            1.93,
+            -9.377
+          ],
+          [
+            2.05,
+            -11
+          ],
+          [
+            2.17,
+            -9.854
+          ],
+          [
+            2.29,
+            -6.854
+          ],
+          [
+            2.41,
+            -3.146
+          ],
+          [
+            2.53,
+            -0.146
+          ],
+          [
+            2.65,
+            1
+          ],
+          [
+            2.8,
+            -0.337
+          ],
+          [
+            2.94,
+            -3.837
+          ],
+          [
+            3.09,
+            -8.163
+          ],
+          [
+            3.23,
+            -11.663
+          ],
+          [
+            3.38,
+            -13
+          ],
+          [
+            3.5,
+            -11.759
+          ],
+          [
+            3.63,
+            -8.509
+          ],
+          [
+            3.75,
+            -4.491
+          ],
+          [
+            3.88,
+            -1.241
+          ],
+          [
+            4,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "mint",
+        "parts": [
+          21,
+          22
+        ],
+        "pivot": [
+          8,
+          19,
+          7
+        ],
+        "axis": "x",
+        "keys": [
+          [
+            0,
+            0
+          ],
+          [
+            0.08,
+            1.91
+          ],
+          [
+            0.15,
+            6.91
+          ],
+          [
+            0.23,
+            13.09
+          ],
+          [
+            0.3,
+            18.09
+          ],
+          [
+            0.38,
+            20
+          ],
+          [
+            0.54,
+            17.326
+          ],
+          [
+            0.71,
+            10.326
+          ],
+          [
+            0.87,
+            1.674
+          ],
+          [
+            1.04,
+            -5.326
+          ],
+          [
+            1.2,
+            -8
+          ],
+          [
+            1.36,
+            -5.517
+          ],
+          [
+            1.52,
+            0.983
+          ],
+          [
+            1.68,
+            9.017
+          ],
+          [
+            1.84,
+            15.517
+          ],
+          [
+            2,
+            18
+          ],
+          [
+            2.16,
+            16.281
+          ],
+          [
+            2.32,
+            11.781
+          ],
+          [
+            2.48,
+            6.219
+          ],
+          [
+            2.64,
+            1.719
+          ],
+          [
+            2.8,
+            0
+          ],
+          [
+            2.96,
+            1.432
+          ],
+          [
+            3.12,
+            5.182
+          ],
+          [
+            3.28,
+            9.818
+          ],
+          [
+            3.44,
+            13.568
+          ],
+          [
+            3.6,
+            15
+          ],
+          [
+            3.68,
+            13.568
+          ],
+          [
+            3.76,
+            9.818
+          ],
+          [
+            3.84,
+            5.182
+          ],
+          [
+            3.92,
+            1.432
+          ],
+          [
+            4,
+            0
+          ]
+        ]
+      }
+    ]
+  }
+}

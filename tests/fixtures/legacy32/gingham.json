@@ -1,0 +1,34 @@
+{
+  "id": "gingham",
+  "title": "莓心桌布",
+  "prompt": "$mc-pixel-studio 画一张 16×16 四向平铺的方块材质，奶杏与浅粉格纹布，中间是一颗草莓红像素心。三个面同纹，低对比底色，不加杂点，附平铺预览。",
+  "kind": "block",
+  "size": 16,
+  "palette": {
+    "P": "ff8192",
+    "R": "ba304b",
+    "W": "fffaf1",
+    "Y": "ffe27a",
+    "h": "ffd9ca",
+    "p": "ffafac",
+    "r": "ed485d"
+  },
+  "side": [
+    "pppphhhhpppphhhh",
+    "pppphhhhpppphhhh",
+    "pppphhhhpppphhhh",
+    "pppphhhhpppphhhh",
+    "hhhhWWrrhrrhWWWW",
+    "hhhhWrPPrrrRWWWW",
+    "hhhhWrPrrYrRWWWW",
+    "hhhhWWrYrrRhWWWW",
+    "pppphhhrrRpphhhh",
+    "pppphhhhRppphhhh",
+    "pppphhhhpppphhhh",
+    "pppphhhhpppphhhh",
+    "hhhhWWWWhhhhWWWW",
+    "hhhhWWWWhhhhWWWW",
+    "hhhhWWWWhhhhWWWW",
+    "hhhhWWWWhhhhWWWW"
+  ]
+}

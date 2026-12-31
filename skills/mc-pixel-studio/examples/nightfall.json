@@ -1,0 +1,37 @@
+{
+  "id": "nightfall",
+  "title": "月牙毯",
+  "kind": "block",
+  "size": 16,
+  "palette": {
+    "k": "252148",
+    "d": "393465",
+    "V": "564687",
+    "v": "8973c8",
+    "p": "e8a7d4",
+    "w": "fff2ca",
+    "Y": "ffda73",
+    "y": "ec9942",
+    "m": "7ce3d6",
+    "g": "46aeb8"
+  },
+  "prompt": "$mc-pixel-studio 原生 16×16，深蓝色夜毯，月牙向右，角落一颗小星。大色簇，单侧受光，轮廓清楚。四边留底色以平铺。",
+  "side": [
+    "dddddddddddddddd",
+    "dddddddddddddddd",
+    "dddddddddddddddd",
+    "ddddddYYYYdddddd",
+    "dddddYYYdddddddd",
+    "ddddYYYddddwdddd",
+    "ddddYYddddwwwddd",
+    "ddddYYdddddwdddd",
+    "ddddYYdddddddddd",
+    "ddddYYYddddddddd",
+    "dddddYYYdddYdddd",
+    "ddddddYYYYYddddd",
+    "dddddddddddddddd",
+    "dddddddddddddddd",
+    "dddddddddddddddd",
+    "dddddddddddddddd"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "gingham",
+  "title": "粉糖心",
+  "kind": "block",
+  "size": 16,
+  "palette": {
+    "k": "653342",
+    "b": "a45a52",
+    "w": "fff9ee",
+    "h": "ffdcd0",
+    "p": "ffb2b6",
+    "r": "ef4762",
+    "R": "c32e53",
+    "g": "4aa78a",
+    "m": "94d5a2",
+    "y": "f2b171"
+  },
+  "prompt": "$mc-pixel-studio 原生 16×16，浅奶油粉方砖，中央一颗柔红色糖心。大色簇，单侧受光，轮廓清楚。四边留底色以平铺。",
+  "side": [
+    "hhhhhhhhhhhhhhhh",
+    "hhhhhhhhhhhhhhhh",
+    "hhhhhhhhhhhhhhhh",
+    "hhhhhhhhhhhhhhhh",
+    "hhhhrrrhhrrrhhhh",
+    "hhhrrwrrrrrrrhhh",
+    "hhhrrrrrrrrrrhhh",
+    "hhhrrrrrrrrrrhhh",
+    "hhhhrrrrrrrrhhhh",
+    "hhhhhrrrrrrhhhhh",
+    "hhhhhhrrrrhhhhhh",
+    "hhhhhhhRRhhhhhhh",
+    "hhhhhhhhhhhhhhhh",
+    "hhhhhhhhhhhhhhhh",
+    "hhhhhhhhhhhhhhhh",
+    "hhhhhhhhhhhhhhhh"
+  ]
+}

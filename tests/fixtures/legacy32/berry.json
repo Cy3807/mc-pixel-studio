@@ -1,0 +1,39 @@
+{
+  "id": "berry",
+  "title": "奶油草莓",
+  "prompt": "$mc-pixel-studio 画一张 16×16 透明物品图标，草莓蘸了一半白巧克力，果蒂是两片薄荷叶，果肉点金黄籽。整块铺色，左上单点高光，深色一格轮廓，交付 PNG。",
+  "kind": "item",
+  "size": 16,
+  "palette": {
+    "G": "24916d",
+    "P": "ff8192",
+    "R": "ba304b",
+    "W": "fffaf1",
+    "Y": "ffe27a",
+    "c": "ffd9ae",
+    "g": "65be77",
+    "k": "372237",
+    "l": "b8ed79",
+    "r": "ed485d",
+    "w": "fff0ce"
+  },
+  "outline": "k",
+  "art": [
+    "................",
+    ".......gG.......",
+    "...llg.gG..gg...",
+    "...gllggGGggG...",
+    "....gGggggGG....",
+    "...PPGrrGGrRR...",
+    "..PPWrrrPrrrRR..",
+    "..PWWrYrrrYrrR..",
+    "..PrrrPrYrrrrR..",
+    "...rrYrPrrYrR...",
+    "...WWrrrWWrrR...",
+    "....WWWWWwwR....",
+    ".....Wwwwcc.....",
+    "......wwcc......",
+    ".......cc.......",
+    "................"
+  ]
+}

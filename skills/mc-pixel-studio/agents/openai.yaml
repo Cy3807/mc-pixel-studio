@@ -1,0 +1,4 @@
+interface:
+  display_name: "方块画室"
+  short_description: "制作原生 16× 体素模型、循环动作、物品图标与无缝方块贴图，导出配方与预览"
+  default_prompt: "使用 $mc-pixel-studio 制作一只 16× 抱着栗子的松鼠和一张栗子物品贴图。"

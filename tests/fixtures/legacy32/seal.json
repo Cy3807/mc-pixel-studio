@@ -1,0 +1,41 @@
+{
+  "id": "seal",
+  "title": "林间来信",
+  "prompt": "$mc-pixel-studio 画一张 16×16 透明物品图标，黄油色信封压着一枚红色心形火漆印，信封口有刚冒出的绿叶。整块铺色，左上单点高光，深色一格轮廓，交付 PNG。",
+  "kind": "item",
+  "size": 16,
+  "palette": {
+    "A": "ffc482",
+    "G": "24916d",
+    "P": "ff8192",
+    "R": "ba304b",
+    "W": "fffaf1",
+    "a": "e99a64",
+    "c": "ffd9ae",
+    "g": "65be77",
+    "k": "372237",
+    "l": "b8ed79",
+    "m": "8fddc4",
+    "r": "ed485d",
+    "w": "fff0ce"
+  },
+  "outline": "k",
+  "art": [
+    "................",
+    ".ccccccgggccccc.",
+    ".cclggcgmGccccc.",
+    ".ccgggGGGcccccc.",
+    ".cccGGGgccccccc.",
+    ".WWWWWWWWWWWWWW.",
+    ".AcwwwwwwwwwwcA.",
+    ".wAccwwwwwwccAa.",
+    ".wcAArrwwrrAAca.",
+    ".wccRPPrrrrRcca.",
+    ".wcAcRrrrRRcAca.",
+    ".wAcccRrrRcccAa.",
+    ".AcccccRRccccca.",
+    ".aaaaaaaaaaaaaa.",
+    "................",
+    "................"
+  ]
+}

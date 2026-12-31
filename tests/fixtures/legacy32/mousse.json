@@ -1,0 +1,1437 @@
+{
+  "id": "mousse",
+  "title": "偷尝一口",
+  "kind": "model",
+  "density": 32,
+  "prompt": "$mc-pixel-studio 奶油白小兔从草莓千层里探出来，双爪扒着糖霜，嘴角沾一滴果酱。两耳一高一折，耳根一朵白雏菊。圆亮可可眼、短鼻、粉腮，奶油沿蛋糕边自然下垂，前面是一颗带籽大草莓，后面打蝴蝶结。 32× 像素密度，手绘像素簇，左上柔光，底部压暗。用同色阶画出体积，减少碎点，背面有设计。导出 Blockbench 工程、Java 模型和六面图集。 大面改用相邻色阶的分区光影，按材质补成簇纹样。脸颊有浅杏色绒毛，夹层露出切开的草莓与气孔。小兔先动动耳朵，闻闻奶油，再抬起头。 另附四秒无缝循环的分组动画工程，底座固定。",
+  "boxes": [
+    {
+      "name": "盘脚",
+      "at": [
+        2,
+        0,
+        3
+      ],
+      "size": [
+        12,
+        1,
+        11
+      ],
+      "mat": "R",
+      "faces": {}
+    },
+    {
+      "name": "瓷盘",
+      "at": [
+        0,
+        1,
+        1
+      ],
+      "size": [
+        16,
+        1,
+        14
+      ],
+      "mat": "P",
+      "faces": {
+        "south": [
+          "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+          "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+        ],
+        "north": [
+          "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+          "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+        ],
+        "east": [
+          "hhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+          "PPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+        ],
+        "west": [
+          "hhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+          "PPPPPPPPPPPPPPPPPPPPPPPPPPPP"
+        ]
+      }
+    },
+    {
+      "name": "草莓夹层",
+      "at": [
+        1,
+        2,
+        2
+      ],
+      "size": [
+        14,
+        5,
+        12
+      ],
+      "mat": "A",
+      "faces": {
+        "south": [
+          "WWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+          "WWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+          "ccchhcccccchhcccccchhccccccc",
+          "AAhAAhAAAAhAAhAAAAhAAhAAAAAA",
+          "aajrRjacaajrRjacaajrRjacaaaa",
+          "rrPPrrrRPrPPrrrrrrPPrrrrrRPr",
+          "rrWprRrrRrWprRrrrrWprRrrrrRr",
+          "wwrrRrwwwwrrRrwwwwrrRrwwwwww",
+          "AcAAcAAaAcAAcAAaAcAAcAAaAAAA",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ],
+        "north": [
+          "WWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+          "WWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+          "ccchhcccccchhcccccchhccccccc",
+          "AAhAAhAAAAhAAhAAAAhAAhAAAAAA",
+          "aajrRjacaajrRjacaajrRjacaaaa",
+          "rrPPrrrRPrPPrrrrrrPPrrrrrRPr",
+          "rrWprRrrRrWprRrrrrWprRrrrrRr",
+          "wwrrRrwwwwrrRrwwwwrrRrwwwwww",
+          "AcAAcAAaAcAAcAAaAcAAcAAaAAAA",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ],
+        "east": [
+          "WWWWWWWWWWWWWWWWWWWWWWWW",
+          "WWWWWWWWWWWWWWWWWWWWWWWW",
+          "ccchhcccccchhcccccchhccc",
+          "AAhAAhAAAAhAAhAAAAhAAhAA",
+          "aajrRjacaajrRjacaajrRjac",
+          "rrPPrrrRPrPPrrrrrrPPrrrr",
+          "rrWprRrrRrWprRrrrrWprRrr",
+          "wwrrRrwwwwrrRrwwwwrrRrww",
+          "AcAAcAAaAcAAcAAaAcAAcAAa",
+          "aaaaaaaaaaaaaaaaaaaaaaaa"
+        ],
+        "west": [
+          "WWWWWWWWWWWWWWWWWWWWWWWW",
+          "WWWWWWWWWWWWWWWWWWWWWWWW",
+          "ccchhcccccchhcccccchhccc",
+          "AAhAAhAAAAhAAhAAAAhAAhAA",
+          "aajrRjacaajrRjacaajrRjac",
+          "rrPPrrrRPrPPrrrrrrPPrrrr",
+          "rrWprRrrRrWprRrrrrWprRrr",
+          "wwrrRrwwwwrrRrwwwwrrRrww",
+          "AcAAcAAaAcAAcAAaAcAAcAAa",
+          "aaaaaaaaaaaaaaaaaaaaaaaa"
+        ]
+      }
+    },
+    {
+      "name": "淋面",
+      "at": [
+        1,
+        7,
+        2
+      ],
+      "size": [
+        14,
+        1,
+        12
+      ],
+      "mat": "W",
+      "faces": {
+        "south": [
+          "wWWWWwwWwWWWWwwWwWWWWwwWwWWW",
+          "hhwwhhhhhhwwhhhhhhwwhhhhhhww"
+        ],
+        "north": [
+          "wWWWWwwWwWWWWwwWwWWWWwwWwWWW",
+          "hhwwhhhhhhwwhhhhhhwwhhhhhhww"
+        ],
+        "east": [
+          "wWWWWwwWwWWWWwwWwWWWWwwW",
+          "hhwwhhhhhhwwhhhhhhwwhhhh"
+        ],
+        "west": [
+          "wWWWWwwWwWWWWwwWwWWWWwwW",
+          "hhwwhhhhhhwwhhhhhhwwhhhh"
+        ]
+      }
+    },
+    {
+      "name": "滴落糖霜",
+      "at": [
+        1,
+        7,
+        1
+      ],
+      "size": [
+        2,
+        1,
+        1
+      ],
+      "mat": "w",
+      "faces": {}
+    },
+    {
+      "name": "滴落糖霜",
+      "at": [
+        4,
+        6,
+        1
+      ],
+      "size": [
+        2,
+        2,
+        1
+      ],
+      "mat": "w",
+      "faces": {}
+    },
+    {
+      "name": "滴落糖霜",
+      "at": [
+        9,
+        7,
+        1
+      ],
+      "size": [
+        2,
+        1,
+        1
+      ],
+      "mat": "w",
+      "faces": {}
+    },
+    {
+      "name": "滴落糖霜",
+      "at": [
+        12,
+        6,
+        1
+      ],
+      "size": [
+        2,
+        2,
+        1
+      ],
+      "mat": "w",
+      "faces": {}
+    },
+    {
+      "name": "滴落糖霜",
+      "at": [
+        0,
+        6,
+        3
+      ],
+      "size": [
+        1,
+        2,
+        2
+      ],
+      "mat": "w",
+      "faces": {}
+    },
+    {
+      "name": "滴落糖霜",
+      "at": [
+        15,
+        6,
+        3
+      ],
+      "size": [
+        1,
+        2,
+        2
+      ],
+      "mat": "w",
+      "faces": {}
+    },
+    {
+      "name": "滴落糖霜",
+      "at": [
+        0,
+        7,
+        7
+      ],
+      "size": [
+        1,
+        1,
+        2
+      ],
+      "mat": "w",
+      "faces": {}
+    },
+    {
+      "name": "滴落糖霜",
+      "at": [
+        15,
+        7,
+        7
+      ],
+      "size": [
+        1,
+        1,
+        2
+      ],
+      "mat": "w",
+      "faces": {}
+    },
+    {
+      "name": "滴落糖霜",
+      "at": [
+        0,
+        6,
+        10
+      ],
+      "size": [
+        1,
+        2,
+        2
+      ],
+      "mat": "w",
+      "faces": {}
+    },
+    {
+      "name": "滴落糖霜",
+      "at": [
+        15,
+        6,
+        10
+      ],
+      "size": [
+        1,
+        2,
+        2
+      ],
+      "mat": "w",
+      "faces": {}
+    },
+    {
+      "name": "兔身",
+      "at": [
+        4,
+        8,
+        6
+      ],
+      "size": [
+        8,
+        2,
+        7
+      ],
+      "mat": "w",
+      "faces": {}
+    },
+    {
+      "name": "脑袋",
+      "at": [
+        3,
+        10,
+        4
+      ],
+      "size": [
+        10,
+        7,
+        9
+      ],
+      "mat": "W",
+      "faces": {
+        "north": [
+          "....................",
+          "....................",
+          "....................",
+          "....................",
+          "....................",
+          "....................",
+          "....................",
+          "....................",
+          "....................",
+          "....................",
+          "....................",
+          "h..................h",
+          "hhw..............whh",
+          "hhhhwwwwwwwwwwwwhhhh"
+        ],
+        "east": [
+          "ff............ffff",
+          "...............fff",
+          "..ii.............f",
+          ".ii............ff.",
+          "..............ffe.",
+          "...........ffffee.",
+          "..........ff..fee.",
+          "..............eee.",
+          "............ffeee.",
+          "...........ffffee.",
+          "ppp......ffffeeee.",
+          "pPp.....fffe..eee.",
+          "hhwfffffeeeeeeeww.",
+          "hhwwwwwwwwwwwwwwhh"
+        ],
+        "south": [
+          "wwwww...wwwww..wwwww",
+          "ww........f.......ww",
+          "w.......i..........w",
+          "....................",
+          "....KK........KK....",
+          "...Kkkk......Kkkk...",
+          "...kiik......kiik...",
+          "...kikk......kikk...",
+          "...knnk..KK..knnk...",
+          "....KK...nn...KK....",
+          ".pppp...K..K...pppp.",
+          ".pPPp....KK....pPPp.",
+          "..........rr........",
+          "hhhhwwwwwwwwwwwwhhhh"
+        ],
+        "west": [
+          "ff............ffff",
+          "...............fff",
+          "..ii.............f",
+          ".ii............ff.",
+          "..............ffe.",
+          "...........ffffee.",
+          "..........ff..fee.",
+          "..............eee.",
+          "............ffeee.",
+          "...........ffffee.",
+          ".........ffffeeee.",
+          "........fffe..eee.",
+          "...fffffeeeeeeeww.",
+          ".................."
+        ]
+      }
+    },
+    {
+      "name": "脸颊",
+      "at": [
+        2,
+        10,
+        5
+      ],
+      "size": [
+        1,
+        4,
+        7
+      ],
+      "mat": "W",
+      "faces": {
+        "east": [
+          "..............",
+          "..............",
+          "..............",
+          "pppp..........",
+          "pPPp..........",
+          "hh............",
+          "..............",
+          "hhhhwwwwwwwwhh"
+        ],
+        "west": [
+          "...ii......ff.",
+          "..........fffe",
+          ".....ff..ff.ee",
+          "....ffff..ffee",
+          ".....ff.ffeeee",
+          "......ffeeewww",
+          "...fffeewwwhhh",
+          ".............."
+        ]
+      }
+    },
+    {
+      "name": "脸颊",
+      "at": [
+        13,
+        10,
+        5
+      ],
+      "size": [
+        1,
+        4,
+        7
+      ],
+      "mat": "W",
+      "faces": {
+        "east": [
+          "...ii......ff.",
+          "..........fffe",
+          ".....ff..ff.ee",
+          "ppppffff..ffee",
+          "pPPp.ff.ffeeee",
+          "hh....ffeeewww",
+          "...fffeewwwhhh",
+          "hhhhwwwwwwwwhh"
+        ]
+      }
+    },
+    {
+      "name": "额头",
+      "at": [
+        4,
+        17,
+        5
+      ],
+      "size": [
+        8,
+        1,
+        7
+      ],
+      "mat": "W",
+      "faces": {
+        "up": [
+          "................",
+          ".iiii........ff.",
+          "..iii..ii...ff..",
+          "...i.......ff...",
+          ".........fff....",
+          "................",
+          "................",
+          "................",
+          "................",
+          "................",
+          "................",
+          "................",
+          "................",
+          "................"
+        ]
+      }
+    },
+    {
+      "name": "左耳",
+      "at": [
+        4,
+        18,
+        7
+      ],
+      "size": [
+        3,
+        5,
+        3
+      ],
+      "mat": "W",
+      "faces": {
+        "south": [
+          "......",
+          "..pp..",
+          ".pPPp.",
+          ".pPPp.",
+          ".pPPp.",
+          ".pPPp.",
+          ".pPPp.",
+          ".pppp.",
+          "..pp..",
+          "......"
+        ],
+        "east": [
+          "ii..ff",
+          "i..fff",
+          "..feee",
+          "..efee",
+          "..feef",
+          ".fffee",
+          "fffeee",
+          "ffeeee",
+          "eeehhh",
+          "hhhhhh"
+        ]
+      }
+    },
+    {
+      "name": "圆耳尖",
+      "at": [
+        4,
+        23,
+        7
+      ],
+      "size": [
+        2,
+        1,
+        3
+      ],
+      "mat": "W",
+      "faces": {}
+    },
+    {
+      "name": "右耳",
+      "at": [
+        9,
+        18,
+        7
+      ],
+      "size": [
+        3,
+        4,
+        3
+      ],
+      "mat": "W",
+      "faces": {
+        "south": [
+          "......",
+          ".pppp.",
+          ".pPPp.",
+          ".pPPp.",
+          ".pPPp.",
+          ".pppp.",
+          "..pp..",
+          "......"
+        ]
+      }
+    },
+    {
+      "name": "弯耳",
+      "at": [
+        12,
+        20,
+        7
+      ],
+      "size": [
+        2,
+        2,
+        3
+      ],
+      "mat": "w",
+      "faces": {
+        "south": [
+          "....",
+          "....",
+          "ppp.",
+          "pp.."
+        ]
+      }
+    },
+    {
+      "name": "耳梢",
+      "at": [
+        13,
+        19,
+        7
+      ],
+      "size": [
+        1,
+        1,
+        2
+      ],
+      "mat": "w",
+      "faces": {}
+    },
+    {
+      "name": "发夹叶",
+      "at": [
+        10,
+        18,
+        5
+      ],
+      "size": [
+        3,
+        1,
+        2
+      ],
+      "mat": "G",
+      "faces": {}
+    },
+    {
+      "name": "花瓣",
+      "at": [
+        11,
+        17,
+        4
+      ],
+      "size": [
+        1,
+        3,
+        1
+      ],
+      "mat": "W",
+      "faces": {
+        "south": [
+          "..",
+          "..",
+          "YY",
+          "yy",
+          "..",
+          ".."
+        ]
+      }
+    },
+    {
+      "name": "侧瓣",
+      "at": [
+        10,
+        18,
+        4
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "mat": "w",
+      "faces": {}
+    },
+    {
+      "name": "侧瓣",
+      "at": [
+        12,
+        18,
+        4
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "mat": "w",
+      "faces": {}
+    },
+    {
+      "name": "小臂",
+      "at": [
+        3,
+        8,
+        4
+      ],
+      "size": [
+        3,
+        2,
+        2
+      ],
+      "mat": "h",
+      "faces": {}
+    },
+    {
+      "name": "爪",
+      "at": [
+        3,
+        8,
+        2
+      ],
+      "size": [
+        3,
+        2,
+        2
+      ],
+      "mat": "W",
+      "faces": {
+        "south": [
+          "......",
+          "......",
+          "..c.c.",
+          "hhchch"
+        ]
+      }
+    },
+    {
+      "name": "小臂",
+      "at": [
+        10,
+        8,
+        4
+      ],
+      "size": [
+        3,
+        2,
+        2
+      ],
+      "mat": "h",
+      "faces": {}
+    },
+    {
+      "name": "爪",
+      "at": [
+        10,
+        8,
+        2
+      ],
+      "size": [
+        3,
+        2,
+        2
+      ],
+      "mat": "W",
+      "faces": {
+        "south": [
+          "......",
+          "......",
+          "..c.c.",
+          "hhchch"
+        ]
+      }
+    },
+    {
+      "name": "草莓",
+      "at": [
+        6,
+        8,
+        1
+      ],
+      "size": [
+        4,
+        2,
+        1
+      ],
+      "mat": "r",
+      "faces": {
+        "south": [
+          "PPgGGg.R",
+          ".W..Y..R",
+          "..Y..YR.",
+          "RRRRRRRR"
+        ]
+      }
+    },
+    {
+      "name": "果肉",
+      "at": [
+        6,
+        8,
+        2
+      ],
+      "size": [
+        4,
+        1,
+        2
+      ],
+      "mat": "r",
+      "faces": {}
+    },
+    {
+      "name": "果蒂",
+      "at": [
+        7,
+        9,
+        2
+      ],
+      "size": [
+        2,
+        1,
+        2
+      ],
+      "mat": "G",
+      "faces": {}
+    },
+    {
+      "name": "嫩叶",
+      "at": [
+        6,
+        9,
+        2
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "mat": "l",
+      "faces": {}
+    },
+    {
+      "name": "嫩叶",
+      "at": [
+        9,
+        9,
+        2
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "mat": "g",
+      "faces": {}
+    },
+    {
+      "name": "奶油花",
+      "at": [
+        1,
+        8,
+        8
+      ],
+      "size": [
+        2,
+        1,
+        3
+      ],
+      "mat": "h",
+      "faces": {}
+    },
+    {
+      "name": "糖珠",
+      "at": [
+        1,
+        9,
+        9
+      ],
+      "size": [
+        2,
+        1,
+        2
+      ],
+      "mat": "r",
+      "faces": {}
+    },
+    {
+      "name": "奶油花",
+      "at": [
+        13,
+        8,
+        8
+      ],
+      "size": [
+        2,
+        1,
+        3
+      ],
+      "mat": "h",
+      "faces": {}
+    },
+    {
+      "name": "糖珠",
+      "at": [
+        13,
+        9,
+        9
+      ],
+      "size": [
+        2,
+        1,
+        2
+      ],
+      "mat": "r",
+      "faces": {}
+    },
+    {
+      "name": "丝带尾",
+      "at": [
+        3,
+        5,
+        14
+      ],
+      "size": [
+        2,
+        3,
+        1
+      ],
+      "mat": "r",
+      "faces": {
+        "north": [
+          ".PP.",
+          "..P.",
+          "..P.",
+          "..P.",
+          "..P.",
+          ".RR."
+        ]
+      }
+    },
+    {
+      "name": "丝带尾",
+      "at": [
+        10,
+        5,
+        14
+      ],
+      "size": [
+        2,
+        3,
+        1
+      ],
+      "mat": "r",
+      "faces": {
+        "north": [
+          ".PP.",
+          "..P.",
+          "..P.",
+          "..P.",
+          "..P.",
+          ".RR."
+        ]
+      }
+    },
+    {
+      "name": "领结",
+      "at": [
+        7,
+        8,
+        13
+      ],
+      "size": [
+        2,
+        2,
+        2
+      ],
+      "mat": "R",
+      "faces": {}
+    },
+    {
+      "name": "缎带",
+      "at": [
+        4,
+        8,
+        13
+      ],
+      "size": [
+        3,
+        2,
+        1
+      ],
+      "mat": "r",
+      "faces": {
+        "north": [
+          "......",
+          "PP...P",
+          "..RR..",
+          "......"
+        ]
+      }
+    },
+    {
+      "name": "缎带",
+      "at": [
+        9,
+        8,
+        13
+      ],
+      "size": [
+        3,
+        2,
+        1
+      ],
+      "mat": "r",
+      "faces": {
+        "north": [
+          "......",
+          "PP...P",
+          "..RR..",
+          "......"
+        ]
+      }
+    }
+  ],
+  "palette": {
+    "A": "ffc482",
+    "G": "24916d",
+    "K": "562e3b",
+    "P": "ff8192",
+    "R": "ba304b",
+    "W": "fffaf1",
+    "Y": "ffe27a",
+    "a": "e99a64",
+    "c": "ffd9ae",
+    "g": "65be77",
+    "h": "ffd9ca",
+    "i": "ffffff",
+    "k": "372237",
+    "l": "b8ed79",
+    "n": "895047",
+    "p": "ffafac",
+    "r": "ed485d",
+    "w": "fff0ce",
+    "y": "ffb646",
+    "e": "f5dfcf",
+    "f": "ffebdd",
+    "j": "f8a276"
+  },
+  "finish": "facets",
+  "motion": {
+    "seconds": 4,
+    "groups": [
+      {
+        "name": "sniff",
+        "parts": [
+          15,
+          16,
+          17,
+          18,
+          24,
+          25,
+          26,
+          27
+        ],
+        "pivot": [
+          8,
+          10,
+          4
+        ],
+        "axis": "x",
+        "keys": [
+          [
+            0,
+            0
+          ],
+          [
+            0.86,
+            0
+          ],
+          [
+            0.98,
+            1.146
+          ],
+          [
+            1.1,
+            4.146
+          ],
+          [
+            1.22,
+            7.854
+          ],
+          [
+            1.34,
+            10.854
+          ],
+          [
+            1.46,
+            12
+          ],
+          [
+            1.5,
+            11.618
+          ],
+          [
+            1.54,
+            10.618
+          ],
+          [
+            1.58,
+            9.382
+          ],
+          [
+            1.62,
+            8.382
+          ],
+          [
+            1.66,
+            8
+          ],
+          [
+            1.71,
+            8.477
+          ],
+          [
+            1.75,
+            9.727
+          ],
+          [
+            1.8,
+            11.273
+          ],
+          [
+            1.84,
+            12.523
+          ],
+          [
+            1.89,
+            13
+          ],
+          [
+            2.02,
+            11.281
+          ],
+          [
+            2.15,
+            6.781
+          ],
+          [
+            2.29,
+            1.219
+          ],
+          [
+            2.42,
+            -3.281
+          ],
+          [
+            2.55,
+            -5
+          ],
+          [
+            2.68,
+            -4.523
+          ],
+          [
+            2.82,
+            -3.273
+          ],
+          [
+            2.95,
+            -1.727
+          ],
+          [
+            3.09,
+            -0.477
+          ],
+          [
+            3.22,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "ear_left",
+        "parts": [
+          19,
+          20
+        ],
+        "pivot": [
+          5.5,
+          18,
+          8.5
+        ],
+        "axis": "z",
+        "keys": [
+          [
+            0,
+            0
+          ],
+          [
+            0.07,
+            2.005
+          ],
+          [
+            0.13,
+            7.255
+          ],
+          [
+            0.2,
+            13.745
+          ],
+          [
+            0.26,
+            18.995
+          ],
+          [
+            0.33,
+            21
+          ],
+          [
+            0.37,
+            18.422
+          ],
+          [
+            0.41,
+            11.672
+          ],
+          [
+            0.46,
+            3.328
+          ],
+          [
+            0.5,
+            -3.422
+          ],
+          [
+            0.54,
+            -6
+          ],
+          [
+            0.6,
+            -4.568
+          ],
+          [
+            0.67,
+            -0.818
+          ],
+          [
+            0.73,
+            3.818
+          ],
+          [
+            0.8,
+            7.568
+          ],
+          [
+            0.86,
+            9
+          ],
+          [
+            0.95,
+            8.141
+          ],
+          [
+            1.04,
+            5.891
+          ],
+          [
+            1.12,
+            3.109
+          ],
+          [
+            1.21,
+            0.859
+          ],
+          [
+            1.3,
+            0
+          ],
+          [
+            1.49,
+            1.241
+          ],
+          [
+            1.67,
+            4.491
+          ],
+          [
+            1.86,
+            8.509
+          ],
+          [
+            2.04,
+            11.759
+          ],
+          [
+            2.23,
+            13
+          ],
+          [
+            2.35,
+            11.759
+          ],
+          [
+            2.48,
+            8.509
+          ],
+          [
+            2.6,
+            4.491
+          ],
+          [
+            2.73,
+            1.241
+          ],
+          [
+            2.85,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "parent": "sniff"
+      },
+      {
+        "name": "ear_right",
+        "parts": [
+          21,
+          22,
+          23
+        ],
+        "pivot": [
+          10.5,
+          18,
+          8.5
+        ],
+        "axis": "z",
+        "keys": [
+          [
+            0,
+            0
+          ],
+          [
+            0.22,
+            0
+          ],
+          [
+            0.29,
+            -1.814
+          ],
+          [
+            0.36,
+            -6.564
+          ],
+          [
+            0.42,
+            -12.436
+          ],
+          [
+            0.49,
+            -17.186
+          ],
+          [
+            0.56,
+            -19
+          ],
+          [
+            0.62,
+            -16.804
+          ],
+          [
+            0.69,
+            -11.054
+          ],
+          [
+            0.75,
+            -3.946
+          ],
+          [
+            0.82,
+            1.804
+          ],
+          [
+            0.88,
+            4
+          ],
+          [
+            0.95,
+            3.618
+          ],
+          [
+            1.03,
+            2.618
+          ],
+          [
+            1.1,
+            1.382
+          ],
+          [
+            1.18,
+            0.382
+          ],
+          [
+            1.25,
+            0
+          ],
+          [
+            1.49,
+            -1.337
+          ],
+          [
+            1.73,
+            -4.837
+          ],
+          [
+            1.98,
+            -9.163
+          ],
+          [
+            2.22,
+            -12.663
+          ],
+          [
+            2.46,
+            -14
+          ],
+          [
+            2.57,
+            -12.663
+          ],
+          [
+            2.68,
+            -9.163
+          ],
+          [
+            2.78,
+            -4.837
+          ],
+          [
+            2.89,
+            -1.337
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "parent": "sniff"
+      }
+    ]
+  }
+}

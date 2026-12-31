@@ -1,0 +1,37 @@
+{
+  "id": "berry",
+  "title": "草莓奶盖",
+  "kind": "item",
+  "size": 16,
+  "palette": {
+    "k": "653342",
+    "b": "a45a52",
+    "w": "fff9ee",
+    "h": "ffdcd0",
+    "p": "ffb2b6",
+    "r": "ef4762",
+    "R": "c32e53",
+    "g": "4aa78a",
+    "m": "94d5a2",
+    "y": "f2b171"
+  },
+  "prompt": "$mc-pixel-studio 原生 16×16，一颗蘸奶油的莓果，双叶果蒂和奶白滴边。大色簇，单侧受光，轮廓清楚。背景透明。",
+  "art": [
+    "................",
+    "....gg....gg....",
+    "....gmmggmmg....",
+    ".....gggggg.....",
+    "...RRRRRRRRRR...",
+    "..RwwwwwwwwwwR..",
+    ".RwwwwwwwwwwwwR.",
+    ".RwwhwwwhrhwwhR.",
+    ".RrhrhhhrrrhhRR.",
+    ".RrrrrrrrrrrrRR.",
+    "..RrrwrrrwrrRR..",
+    "...RrrrrrrrRR...",
+    "....RrrwrrRR....",
+    ".....RrrrRR.....",
+    "......RRRR......",
+    "................"
+  ]
+}
