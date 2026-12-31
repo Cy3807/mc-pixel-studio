@@ -6,7 +6,9 @@
 - 源码与发布包一致，所有配方和导出逻辑均可阅读。
 - 没有自动更新，可自行核对版本后手动替换。[安全说明](SECURITY.md)
 
-[在线画室](https://www.cy3807.com/studio/) · [29 件作品的提示词与配方](gallery/prompts.md) · [下载 Skill 和成品](https://github.com/Cy3807/mc-pixel-studio/releases/tag/v1.0.0)
+[下载离线画室](https://github.com/Cy3807/mc-pixel-studio/releases/download/v1.0.0/studio-offline.zip) · [29 件作品的提示词与配方](gallery/prompts.md) · [下载 Skill 和成品](https://github.com/Cy3807/mc-pixel-studio/releases/tag/v1.0.0)
+
+解压离线画室，打开 `studio/index.html`，可浏览全部作品、复制提示词、下载配方。在「3D 动作展柜」里拖动旋转，点选单件可下载带动画的 GLB。
 
 ![像素旅行记 · 云端邮航、鲸歌海岸、樱花铃祭](gallery/voyage.gif)
 
